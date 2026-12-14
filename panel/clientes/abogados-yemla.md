@@ -14,6 +14,9 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 14/12/2026 — Sigue PENDIENTE DE DATOS
+Sin cambios: la ficha sigue vacía. Necesito lo mismo que pedí el 12/12 (ver abajo): sobre todo **dónde vive** (dirección web y/o repositorio) y **qué quieres mejorar**. En cuanto me des la dirección web, hago la primera revisión desde fuera.
+
 ### 12/12/2026 — PENDIENTE DE DATOS
 No puedo revisar todavía porque la ficha solo tiene la plantilla. Para la próxima ronda necesito que me digas:
 

@@ -21,6 +21,15 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 14/12/2026 — Segunda ronda (sin novedades)
+Revisado de nuevo el repo `folio-penal`: **no ha cambiado nada** desde la ronda anterior (sigue en el mismo commit) y **mi rama `agente/stans-causas-2026-12-12` sigue sin fusionar**. No hay código nuevo que revisar ni cambios nuevos que preparar hoy.
+
+Sigue todo pendiente de ti, por orden:
+1. **Revisar y decidir sobre la rama `agente/stans-causas-2026-12-12`** (cambio de modelo por defecto a Opus 5.5 + aviso de retención). Si te vale, fusiónala; si prefieres mantener Fable, dímelo y la revierto.
+2. **Probar con una causa real** (un escrito y la cronología). Necesito que lo hagas tú: no tengo documentos reales.
+3. **Probar el instalador de Windows** en un equipo Windows.
+4. (Propuesta, si te parece) montar CI con `npm test` + `npm run typecheck`. Lo preparo en una rama cuando me digas.
+
 ### 12/12/2026 — Primera ronda
 
 **Qué está bien (y es mucho):**
