@@ -21,6 +21,11 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 17/12/2026 — Tercera ronda (sin novedades)
+Igual que el 14/12: el repo `folio-penal` no ha cambiado y la rama `agente/stans-causas-2026-12-12` sigue **sin fusionar**. Nada nuevo que hacer por mi parte.
+
+**Nota honesta:** llevamos tres rondas seguidas sin novedades porque todo lo pendiente depende de ti (revisar la rama, probar con una causa real, probar el instalador de Windows). La revisión dos veces por semana no aporta nada nuevo mientras siga así. Cuando puedas, o bien me das pie en alguno de esos puntos, o si prefieres, pausa la tarea programada hasta que haya algo que mirar (puedes decírmelo y te explico cómo).
+
 ### 14/12/2026 — Segunda ronda (sin novedades)
 Revisado de nuevo el repo `folio-penal`: **no ha cambiado nada** desde la ronda anterior (sigue en el mismo commit) y **mi rama `agente/stans-causas-2026-12-12` sigue sin fusionar**. No hay código nuevo que revisar ni cambios nuevos que preparar hoy.
 
