@@ -14,6 +14,9 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 21/12/2026 — Sigue PENDIENTE DE DATOS
+Cuarta ronda sin cambios. Sigo necesitando **dónde vive** (dirección web y/o repositorio) y **qué quieres mejorar**.
+
 ### 17/12/2026 — Sigue PENDIENTE DE DATOS
 Sin cambios por tercera ronda seguida. Sigo necesitando lo mismo: **dónde vive** (dirección web y/o repositorio) y **qué quieres mejorar**. Con la dirección web hago la primera revisión desde fuera (velocidad en móvil, SEO local, textos).
 
