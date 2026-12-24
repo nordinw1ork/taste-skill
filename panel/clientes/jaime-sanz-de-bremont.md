@@ -14,6 +14,9 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 24/12/2026 — Sigue PENDIENTE DE DATOS
+Quinta ronda sin cambios. Sigo necesitando **dónde vive** y **qué quieres mejorar**.
+
 ### 21/12/2026 — Sigue PENDIENTE DE DATOS
 Cuarta ronda sin cambios. Sigo necesitando **dónde vive** (dirección web y/o repositorio) y **qué quieres mejorar**.
 

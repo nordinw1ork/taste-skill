@@ -21,6 +21,9 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 24/12/2026 — Quinta ronda (sin novedades)
+Sin cambios (`folio-penal` igual, rama sin fusionar). Quinta ronda seguida sin nada que revisar; además es festivo. Todo sigue pendiente de ti (ver 17/12). Sugerencia: pausa la tarea programada hasta la vuelta de vacaciones.
+
 ### 21/12/2026 — Cuarta ronda (sin novedades)
 Igual que las dos anteriores: `folio-penal` sin cambios y la rama `agente/stans-causas-2026-12-12` sin fusionar. Sigue todo pendiente de ti (ver 17/12). No pauso yo la tarea programada; si quieres pararla hasta que haya algo que revisar, dímelo y te digo cómo, o hazlo tú desde tus tareas programadas.
 
