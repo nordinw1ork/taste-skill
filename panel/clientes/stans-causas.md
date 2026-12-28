@@ -21,6 +21,9 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 28/12/2026 — Sexta ronda (sin novedades)
+Sin cambios (`folio-penal` igual, rama sin fusionar). Todo sigue pendiente de ti (ver 17/12).
+
 ### 24/12/2026 — Quinta ronda (sin novedades)
 Sin cambios (`folio-penal` igual, rama sin fusionar). Quinta ronda seguida sin nada que revisar; además es festivo. Todo sigue pendiente de ti (ver 17/12). Sugerencia: pausa la tarea programada hasta la vuelta de vacaciones.
 
