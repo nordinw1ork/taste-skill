@@ -21,6 +21,9 @@
 ## Historial de revisiones
 <!-- el agente añade aquí cada ronda, la más reciente arriba -->
 
+### 31/12/2026 — Séptima ronda (sin novedades)
+Sin cambios (`folio-penal` igual, rama sin fusionar). Todo sigue pendiente de ti (ver 17/12).
+
 ### 28/12/2026 — Sexta ronda (sin novedades)
 Sin cambios (`folio-penal` igual, rama sin fusionar). Todo sigue pendiente de ti (ver 17/12).
 
